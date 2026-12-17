@@ -5,6 +5,7 @@ yscale = 1;
 lado = 1;
 
 gameover = 0;
+gameover_sqc = false
 
 y_atual = 0
 

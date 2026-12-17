@@ -1,4 +1,4 @@
-global.points += 15;
+global.points += 1;
 
 instance_destroy(other);
 
